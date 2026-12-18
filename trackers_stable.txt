@@ -65,3 +65,4 @@ http://tracker.internetwarriors.net:1337/announce
 udp://tr4ck3r.duckdns.org:6969/announce
 udp://v2.iperson.xyz:6969/announce
 udp://opentracker2.lain.moscow:6969/announce
+udp://opentracker.lain.moscow:6969/announce
